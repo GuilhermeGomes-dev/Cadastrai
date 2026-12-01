@@ -1,0 +1,12 @@
+# PyCharm (configurações da IDE — não pertencem ao repositório)
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
